@@ -1,0 +1,471 @@
+/* =====================================================
+   GLOBAL RESET & BASE
+===================================================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+.navbar {
+  background-color: #fff;
+}
+
+.navbar-brand {
+  font-family: "Major Mono Display", monospace;
+}
+
+#navbarTogglerDemo01:active {
+  color: black;
+}
+
+.form-control:hover {
+  border: 1px solid black;
+  transition: .14s all ease-in-out;
+}
+
+
+/* =====================================================
+   HERO SECTION
+===================================================== */
+.hero {
+  height: 100vh;
+  background: url("assets/spacejoy-9M66C_w_ToM-unsplash.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 70px;
+}
+
+.hero-overlay {
+  background: rgba(0,0,0,0.45);
+  padding: 60px;
+  text-align: center;
+  width: 100%;
+}
+
+.hero h2 {
+  font-family: "Major Mono Display", monospace;
+  font-size: 4vw;
+  color: #fff;
+}
+
+.hero p {
+  margin-top: 15px;
+  color: #ccc;
+  font-size: 1.1vw;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.hero-buttons button {
+  padding: 12px 28px;
+  border: none;
+  background: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.hero-buttons button:hover {
+  background: #444;
+  color: #fff;
+}
+
+/* ---------- HERO RESPONSIVE ---------- */
+@media (max-width: 992px) {
+  .hero h2 { font-size: 8vw; }
+  .hero p  { font-size: 3vw; }
+}
+
+
+/* =====================================================
+   MINI NAV
+===================================================== */
+.mini-nav {
+  height: 80px;
+  background: #fff;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 0 60px;
+  border-bottom: 1px solid #eee;
+}
+
+.mini-nav h3 {
+  font-family: "Major Mono Display", monospace;
+  font-size: 18px;
+}
+
+.icons {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.divider {
+  width: 1px;
+  height: 20px;
+  background: #ccc;
+}
+.icons i{
+  transition:  all .14s ease ;
+}
+.icons i:hover{
+    transition:  all .14s ease ;
+   color: #7f7d7d; 
+   cursor: pointer;
+   scale: 1.1;
+}
+
+/* =====================================================
+   CATEGORIES
+===================================================== */
+.categories-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0 20px;
+  overflow-x: hidden;
+}
+
+.categories {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.categories li {
+  padding: 8px 22px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: .2s;
+  white-space: nowrap;
+}
+
+.categories li.active,
+.categories li:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* ---------- CATEGORIES RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .categories-wrapper {
+    justify-content: flex-start;
+    padding-left: 16px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .categories-wrapper::-webkit-scrollbar {
+    display: none;
+  }
+
+  .categories {
+    gap: 12px;
+  }
+
+  .categories li {
+    padding: 8px 18px;
+    font-size: 13px;
+  }
+}
+
+
+/* =====================================================
+   ALBUM SECTION
+===================================================== */
+.album {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+}
+
+.album-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 30px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+/* Text Card */
+.text-card {
+  padding: 30px;
+}
+
+.text-card span {
+  color: #c2a000;
+  font-size: 14px;
+}
+
+.text-card h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.2rem;
+  margin: 15px 0;
+  line-height: 1.1;
+}
+
+.text-card p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.text-card button {
+  background: #000;
+  color: #fff;
+  padding: 10px 26px;
+  border: none;
+  cursor: pointer;
+  &:hover i{
+    transition: all .14s ease;
+  /* color: #c2a000; */
+  scale: 1.1;
+  }
+}
+
+/* Image Cards */
+.image {
+  min-height: 280px;
+  background-size: cover;
+  background-position: center;
+}
+
+.img1 { background-image: url("assets/firdaus-mohd-18UHIXQiJAs-unsplash.jpg"); }
+.img2 { background-image: url("assets/curtain-inin-pDTlgr1GjUQ-unsplash.jpg"); }
+.img-wide {
+  background-image: url("assets/ubaid-e-alyafizi-8USjWmko4jQ-unsplash.jpg");
+  grid-column: 2 / 4;
+}
+.small-text {
+  background: url("assets/inside-weather-Uxqlfigh6oE-unsplash.jpg") center/cover no-repeat;
+}
+
+/* ---------- ALBUM RESPONSIVE ---------- */
+@media (max-width: 992px) {
+  .album-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .img-wide {
+    grid-column: auto;
+  }
+}
+
+
+/* =====================================================
+   FEATURE SECTION
+===================================================== */
+.feature-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  background: #f6f1eb;
+}
+
+.feature-text {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+  margin-bottom: 60px;
+}
+
+.label {
+  font-size: 12px;
+  color: #c0a35a;
+  letter-spacing: 1px;
+}
+
+.left-text h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.4rem;
+  line-height: 1.15;
+  margin: 15px 0 25px;
+}
+
+.left-text button {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 10px 26px;
+  cursor: pointer;
+}
+
+.right-text h4 {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.right-text p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.meta {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #777;
+}
+
+/* Image Grid */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.img {
+  height: 260px;
+  border-radius: 18px;
+  background-size: cover;
+  background-position: center;
+}
+
+.img-1 { background-image: url("assets/allison-saeng-bNInPn9zceg-unsplash.jpg"); }
+.img-2 { background-image: url("assets/deconovo-gVKmonDbotU-unsplash.jpg"); }
+.img-3 { background-image: url("assets/hassam-tariq-yqnmmCycGo8-unsplash.jpg"); }
+
+/* ---------- FEATURE RESPONSIVE ---------- */
+@media (max-width: 900px) {
+  .feature-text {
+    grid-template-columns: 1fr;
+  }
+
+  .image-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+.site-footer {
+  background: #111;
+  color: #ccc;
+  padding: 80px 20px 30px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 50px;
+}
+
+.footer-col.brand h3 {
+  font-family: "Major Mono Display", monospace;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.footer-col.brand p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #aaa;
+}
+
+.footer-col h4 {
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  font-size: 14px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  color: #bbb;
+  transition: .2s;
+}
+
+.footer-col ul li:hover {
+  color: #fff;
+}
+
+.socials {
+  display: flex;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.socials i {
+  width: 36px;
+  height: 36px;
+  background: #1c1c1c;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.socials i:hover {
+  background: #fff;
+  color: #111;
+}
+
+.footer-bottom {
+  margin-top: 50px;
+  border-top: 1px solid #222;
+  padding-top: 20px;
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+}
+
+/* ---------- FOOTER RESPONSIVE ---------- */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-col.brand {
+    text-align: center;
+  }
+
+  .socials {
+    justify-content: center;
+  }
+}
